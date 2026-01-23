@@ -305,9 +305,9 @@ python neurosploit.py \
 
 1. **Read the Full Documentation:** Check `README.md`
 2. **Explore Agent Prompts:** Look at `prompts/md_library/`
-3. **Review Improvements:** Read `IMPROVEMENTS.md`
+3. **Create Custom Agents:** See `CUSTOM_AGENT_GUIDE.md` for comprehensive guide on building your own security agents
 4. **Customize Config:** Edit `config/config.json`
-5. **Create Custom Agents:** Use `custom_agents/example_agent.py` as template
+5. **Use Example Template:** Reference `custom_agents/example_agent.py` as starting point
 
 ---
 

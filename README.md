@@ -217,6 +217,8 @@ NeuroSploitv2 comes with several predefined agent roles, each with a unique pers
 *   **`cwe_expert`**: Analyzes code and reports for weaknesses based on MITRE CWE Top 25.
 *   **`malware_analyst`**: Examines malware samples to understand functionality and identify IOCs.
 
+**Want to create your own agent?** Check out the [CUSTOM_AGENT_GUIDE.md](CUSTOM_AGENT_GUIDE.md) for step-by-step instructions and examples for building agents for code review, cloud security, API testing, IoT security, mobile apps, and more!
+
 ## 📚 Prompt System
 
 Agent roles are powered by `.md` (Markdown) prompt files located in `prompts/md_library/`. Each `.md` file defines a `User Prompt` and a `System Prompt` that guide the LLM's behavior and context for that specific agent role. This allows for highly customized and effective AI-driven interactions.
@@ -229,6 +231,7 @@ Results from agent executions are saved in the `results/` directory as JSON file
 
 *   **Custom Agent Roles:** Easily define new agent roles by creating a new `.md` file in `prompts/md_library/` and adding its configuration to the `agent_roles` section in `config.json`.
 *   **Custom Tools:** Add new tools to the `tools` section in `config.json` and grant specific agent roles permission to use them.
+*   **📘 Custom Agent Creation Guide:** See [CUSTOM_AGENT_GUIDE.md](CUSTOM_AGENT_GUIDE.md) for comprehensive documentation on creating custom security agents. Learn how to build agents for code review, cloud security, API testing, IoT security, and more!
 
 ## 🤝 Contributing
 
